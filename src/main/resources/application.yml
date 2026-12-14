@@ -1,0 +1,19 @@
+repair:
+  sla:
+    normal: 48h
+    urgent: 8h
+  export:
+    directory: ./reports
+  demo:
+    enabled: true
+
+spring:
+  jackson:
+    mapper:
+      allow-coercion-of-scalars: false
+    deserialization:
+      accept-float-as-int: false
+      fail-on-trailing-tokens: true
+    datatype:
+      enum:
+        fail-on-numbers-for-enums: true

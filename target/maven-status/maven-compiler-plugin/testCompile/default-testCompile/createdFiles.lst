@@ -1,0 +1,7 @@
+ru/repair/workshop/adapter/csv/CsvWorkloadExporterTest.class
+ru/repair/workshop/application/TicketServiceTest$StubTickets.class
+ru/repair/workshop/adapter/web/TicketControllerTest.class
+ru/repair/workshop/application/TicketServiceTest.class
+ru/repair/workshop/config/SlaConfigurationTest.class
+ru/repair/workshop/WorkshopHttpIT.class
+ru/repair/workshop/config/SlaConfigurationTest$SlaConfiguration.class
